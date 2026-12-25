@@ -25,3 +25,13 @@ settings = Settings()
 
 UPLOAD_DIR: Path = Path("private_uploads")
 MAX_UPLOAD_SIZE: int = 5 * 1024 * 1024  # 5 MB
+
+STRIPE_SECRET_KEY: str
+STRIPE_WEBHOOK_SECRET: str
+
+FRONTEND_SUCCESS_URL: str = (
+    "http://localhost:5173/donation/success"
+)
+FRONTEND_CANCEL_URL: str = (
+    "http://localhost:5173/donation/cancel"
+)

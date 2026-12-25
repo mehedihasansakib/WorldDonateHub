@@ -15,6 +15,9 @@ from app.models.auth_session import AuthSession
 from app.models.charity import Charity
 from app.models.charity_document import CharityDocument
 from app.models.campaign import Campaign
+from app.models.donation import Donation
+from app.models.donation import Donation
+from app.models.payment_event import PaymentEvent
 
 config = context.config
 
